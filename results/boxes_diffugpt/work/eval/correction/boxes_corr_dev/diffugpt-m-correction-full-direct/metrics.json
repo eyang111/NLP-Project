@@ -1,0 +1,79 @@
+{
+  "dataset": "boxes_corr_dev",
+  "mode": "direct",
+  "model_name_or_path": "gpt2-medium",
+  "cutoff_len": 320,
+  "diffusion_steps": 64,
+  "logits_temp": 0.98,
+  "dtype": "auto",
+  "limit": null,
+  "checkpoint_dir": "/orcd/home/002/eyang1/boxes_diffugpt/work/outputs/diffugpt-m-correction-full",
+  "written_state_accuracy": 0.8689583333333334,
+  "written_state_unreadable": 0.009583333333333333,
+  "verdict_agrees_with_written_state": 0.5532183424484645,
+  "examples": 4800,
+  "true_candidates": 2400,
+  "corrupted_candidates": 2400,
+  "detection_accuracy": 0.58625,
+  "flags_corrupted (recall)": 0.8495833333333334,
+  "accepts_true (specificity)": 0.3229166666666667,
+  "precision": 0.556495633187773,
+  "f1": 0.6724934036939314,
+  "unparsable": 0.0,
+  "repair_exact": 0.6420833333333333,
+  "repair_exact_when_flagged": 0.7557626287395782,
+  "repair_box_accuracy": 0.8071428571428613,
+  "adopted_state_accuracy": 0.818125,
+  "by_error_kind": {
+    "add": {
+      "n": 825,
+      "flagged": 0.8351515151515152,
+      "repaired_exactly": 0.5927272727272728
+    },
+    "move": {
+      "n": 778,
+      "flagged": 0.9061696658097687,
+      "repaired_exactly": 0.5989717223650386
+    },
+    "remove": {
+      "n": 797,
+      "flagged": 0.8092848180677541,
+      "repaired_exactly": 0.7352572145545797
+    }
+  },
+  "by_error_location": {
+    "action boxes only": {
+      "n": 344,
+      "flagged": 0.7936046511627907,
+      "repaired_exactly": 0.2819767441860465
+    },
+    "untouched boxes only": {
+      "n": 1777,
+      "flagged": 0.8531232414181205,
+      "repaired_exactly": 0.7630838491840181
+    },
+    "both": {
+      "n": 279,
+      "flagged": 0.8960573476702509,
+      "repaired_exactly": 0.3154121863799283
+    }
+  },
+  "by_action": {
+    "move": {
+      "n": 1390,
+      "detection_accuracy": 0.5625899280575539,
+      "adopted_state_accuracy": 0.7748201438848921
+    },
+    "put": {
+      "n": 1158,
+      "detection_accuracy": 0.5699481865284974,
+      "adopted_state_accuracy": 0.8100172711571675
+    },
+    "remove": {
+      "n": 2252,
+      "detection_accuracy": 0.6092362344582594,
+      "adopted_state_accuracy": 0.8490230905861457
+    }
+  },
+  "truncated_inputs": 0
+}

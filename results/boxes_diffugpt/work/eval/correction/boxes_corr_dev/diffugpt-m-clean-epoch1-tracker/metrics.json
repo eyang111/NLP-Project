@@ -1,0 +1,76 @@
+{
+  "dataset": "boxes_corr_dev",
+  "mode": "tracker",
+  "model_name_or_path": "gpt2-medium",
+  "cutoff_len": 256,
+  "diffusion_steps": 64,
+  "logits_temp": 0.98,
+  "dtype": "auto",
+  "limit": null,
+  "checkpoint_dir": "/orcd/home/002/eyang1/boxes_diffugpt/work/baselines/diffugpt-m-clean-epoch1",
+  "examples": 4800,
+  "true_candidates": 2400,
+  "corrupted_candidates": 2400,
+  "detection_accuracy": 0.9625,
+  "flags_corrupted (recall)": 0.9995833333333334,
+  "accepts_true (specificity)": 0.9254166666666667,
+  "precision": 0.9305663304887509,
+  "f1": 0.9638408999598232,
+  "unparsable": 0.0,
+  "repair_exact": 0.9254166666666667,
+  "repair_exact_when_flagged": 0.9258024176740308,
+  "repair_box_accuracy": 0.9889880952380952,
+  "adopted_state_accuracy": 0.9254166666666667,
+  "by_error_kind": {
+    "add": {
+      "n": 825,
+      "flagged": 1.0,
+      "repaired_exactly": 0.9345454545454546
+    },
+    "move": {
+      "n": 778,
+      "flagged": 1.0,
+      "repaired_exactly": 0.9113110539845758
+    },
+    "remove": {
+      "n": 797,
+      "flagged": 0.998745294855709,
+      "repaired_exactly": 0.9297365119196989
+    }
+  },
+  "by_error_location": {
+    "action boxes only": {
+      "n": 344,
+      "flagged": 0.997093023255814,
+      "repaired_exactly": 0.9302325581395349
+    },
+    "untouched boxes only": {
+      "n": 1777,
+      "flagged": 1.0,
+      "repaired_exactly": 0.9335959482273495
+    },
+    "both": {
+      "n": 279,
+      "flagged": 1.0,
+      "repaired_exactly": 0.8673835125448028
+    }
+  },
+  "by_action": {
+    "move": {
+      "n": 1390,
+      "detection_accuracy": 0.9165467625899281,
+      "adopted_state_accuracy": 0.8345323741007195
+    },
+    "put": {
+      "n": 1158,
+      "detection_accuracy": 0.9455958549222798,
+      "adopted_state_accuracy": 0.8911917098445595
+    },
+    "remove": {
+      "n": 2252,
+      "detection_accuracy": 0.9995559502664298,
+      "adopted_state_accuracy": 0.9991119005328597
+    }
+  },
+  "truncated_inputs": 0
+}

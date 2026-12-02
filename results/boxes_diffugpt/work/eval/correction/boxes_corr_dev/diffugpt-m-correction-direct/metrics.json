@@ -1,0 +1,76 @@
+{
+  "dataset": "boxes_corr_dev",
+  "mode": "direct",
+  "model_name_or_path": "gpt2-medium",
+  "cutoff_len": 320,
+  "diffusion_steps": 64,
+  "logits_temp": 0.98,
+  "dtype": "auto",
+  "limit": null,
+  "checkpoint_dir": "/orcd/home/002/eyang1/boxes_diffugpt/work/outputs/diffugpt-m-correction",
+  "examples": 4800,
+  "true_candidates": 2400,
+  "corrupted_candidates": 2400,
+  "detection_accuracy": 0.5339583333333333,
+  "flags_corrupted (recall)": 0.09875,
+  "accepts_true (specificity)": 0.9691666666666666,
+  "precision": 0.7620578778135049,
+  "f1": 0.1748432312799705,
+  "unparsable": 0.0,
+  "repair_exact": 0.029583333333333333,
+  "repair_exact_when_flagged": 0.29957805907172996,
+  "repair_box_accuracy": 0.05279761904761908,
+  "adopted_state_accuracy": 0.5058333333333334,
+  "by_error_kind": {
+    "add": {
+      "n": 825,
+      "flagged": 0.052121212121212124,
+      "repaired_exactly": 0.01818181818181818
+    },
+    "move": {
+      "n": 778,
+      "flagged": 0.11182519280205655,
+      "repaired_exactly": 0.038560411311053984
+    },
+    "remove": {
+      "n": 797,
+      "flagged": 0.1342534504391468,
+      "repaired_exactly": 0.03262233375156838
+    }
+  },
+  "by_error_location": {
+    "action boxes only": {
+      "n": 344,
+      "flagged": 0.05232558139534884,
+      "repaired_exactly": 0.014534883720930232
+    },
+    "untouched boxes only": {
+      "n": 1777,
+      "flagged": 0.10917276308384918,
+      "repaired_exactly": 0.03376477208778841
+    },
+    "both": {
+      "n": 279,
+      "flagged": 0.08960573476702509,
+      "repaired_exactly": 0.021505376344086023
+    }
+  },
+  "by_action": {
+    "move": {
+      "n": 1390,
+      "detection_accuracy": 0.5172661870503598,
+      "adopted_state_accuracy": 0.4985611510791367
+    },
+    "put": {
+      "n": 1158,
+      "detection_accuracy": 0.5371329879101899,
+      "adopted_state_accuracy": 0.49740932642487046
+    },
+    "remove": {
+      "n": 2252,
+      "detection_accuracy": 0.5426287744227354,
+      "adopted_state_accuracy": 0.5146536412078153
+    }
+  },
+  "truncated_inputs": 0
+}

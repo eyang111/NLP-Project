@@ -1,0 +1,121 @@
+{
+  "dataset": "boxes_corr_dev",
+  "mode": "direct",
+  "seed": 0,
+  "limit": null,
+  "corrupt_share": 0.5,
+  "model": "GPT-2 medium",
+  "checkpoint_dir": "/orcd/home/002/eyang1/boxes_diffugpt/runs/gpt2-correction-action50/checkpoint",
+  "max_new_tokens": 160,
+  "data_path": "/orcd/home/002/eyang1/boxes_diffugpt/work/DiffuLLaMA/LLaMA-Factory/data/boxes_correction_action50/corr_dev.json",
+  "data_sha256": "4ab44f7a050d0d34d6b8fcbd2c54f5b7d82f91c1e432a6dfe5096e4c122b9db3",
+  "batch_size": 32,
+  "num_boxes": 7,
+  "trajectories": 200,
+  "final_state_accuracy": 0.995,
+  "all_states_right": 0.995,
+  "state_accuracy_all_steps": 0.9954166666666666,
+  "teacher_forced_state_accuracy": 0.9995833333333334,
+  "accepts_true_candidates": 0.9958711808422791,
+  "flags_corrupted_candidates": 0.9991589571068125,
+  "after_a_right_state_goes_wrong": {
+    "all": 0.00041841004184100416,
+    "candidate_true": 0.0,
+    "candidate_corrupted": 0.0008445945945945946,
+    "n": 2390
+  },
+  "after_a_wrong_state_recovers": {
+    "all": 0.0,
+    "candidate_true": 0.0,
+    "candidate_corrupted": 0.0,
+    "n": 10
+  },
+  "fallback_rate": 0.0,
+  "truncated_inputs": 0,
+  "by_step": [
+    {
+      "step": 1,
+      "n": 200,
+      "state_right": 1.0,
+      "teacher_forced": 1.0,
+      "previous_state_wrong": 0.0
+    },
+    {
+      "step": 2,
+      "n": 200,
+      "state_right": 0.995,
+      "teacher_forced": 0.995,
+      "previous_state_wrong": 0.0
+    },
+    {
+      "step": 3,
+      "n": 200,
+      "state_right": 0.995,
+      "teacher_forced": 1.0,
+      "previous_state_wrong": 0.005
+    },
+    {
+      "step": 4,
+      "n": 200,
+      "state_right": 0.995,
+      "teacher_forced": 1.0,
+      "previous_state_wrong": 0.005
+    },
+    {
+      "step": 5,
+      "n": 200,
+      "state_right": 0.995,
+      "teacher_forced": 1.0,
+      "previous_state_wrong": 0.005
+    },
+    {
+      "step": 6,
+      "n": 200,
+      "state_right": 0.995,
+      "teacher_forced": 1.0,
+      "previous_state_wrong": 0.005
+    },
+    {
+      "step": 7,
+      "n": 200,
+      "state_right": 0.995,
+      "teacher_forced": 1.0,
+      "previous_state_wrong": 0.005
+    },
+    {
+      "step": 8,
+      "n": 200,
+      "state_right": 0.995,
+      "teacher_forced": 1.0,
+      "previous_state_wrong": 0.005
+    },
+    {
+      "step": 9,
+      "n": 200,
+      "state_right": 0.995,
+      "teacher_forced": 1.0,
+      "previous_state_wrong": 0.005
+    },
+    {
+      "step": 10,
+      "n": 200,
+      "state_right": 0.995,
+      "teacher_forced": 1.0,
+      "previous_state_wrong": 0.005
+    },
+    {
+      "step": 11,
+      "n": 200,
+      "state_right": 0.995,
+      "teacher_forced": 1.0,
+      "previous_state_wrong": 0.005
+    },
+    {
+      "step": 12,
+      "n": 200,
+      "state_right": 0.995,
+      "teacher_forced": 1.0,
+      "previous_state_wrong": 0.005
+    }
+  ]
+}

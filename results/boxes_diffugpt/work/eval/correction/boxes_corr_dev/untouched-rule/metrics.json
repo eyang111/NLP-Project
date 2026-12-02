@@ -1,0 +1,75 @@
+{
+  "dataset": "boxes_corr_dev",
+  "mode": "untouched_rule",
+  "model_name_or_path": "gpt2-medium",
+  "cutoff_len": null,
+  "diffusion_steps": 64,
+  "logits_temp": 0.98,
+  "dtype": "auto",
+  "limit": null,
+  "checkpoint_dir": null,
+  "examples": 4800,
+  "true_candidates": 2400,
+  "corrupted_candidates": 2400,
+  "detection_accuracy": 0.9283333333333333,
+  "flags_corrupted (recall)": 0.8566666666666667,
+  "accepts_true (specificity)": 1.0,
+  "precision": 1.0,
+  "f1": 0.9228007181328546,
+  "unparsable": 0.0,
+  "repair_exact": 0.7404166666666666,
+  "repair_exact_when_flagged": 0.8642996108949417,
+  "repair_box_accuracy": 0.8400595238095263,
+  "adopted_state_accuracy": 0.8702083333333334,
+  "by_error_kind": {
+    "add": {
+      "n": 825,
+      "flagged": 0.7660606060606061,
+      "repaired_exactly": 0.7660606060606061
+    },
+    "move": {
+      "n": 778,
+      "flagged": 0.987146529562982,
+      "repaired_exactly": 0.62853470437018
+    },
+    "remove": {
+      "n": 797,
+      "flagged": 0.823086574654956,
+      "repaired_exactly": 0.823086574654956
+    }
+  },
+  "by_error_location": {
+    "action boxes only": {
+      "n": 344,
+      "flagged": 0.0,
+      "repaired_exactly": 0.0
+    },
+    "untouched boxes only": {
+      "n": 1777,
+      "flagged": 1.0,
+      "repaired_exactly": 1.0
+    },
+    "both": {
+      "n": 279,
+      "flagged": 1.0,
+      "repaired_exactly": 0.0
+    }
+  },
+  "by_action": {
+    "move": {
+      "n": 1390,
+      "detection_accuracy": 0.8884892086330936,
+      "adopted_state_accuracy": 0.802158273381295
+    },
+    "put": {
+      "n": 1158,
+      "detection_accuracy": 0.9473229706390328,
+      "adopted_state_accuracy": 0.8963730569948186
+    },
+    "remove": {
+      "n": 2252,
+      "detection_accuracy": 0.9431616341030196,
+      "adopted_state_accuracy": 0.8987566607460036
+    }
+  }
+}

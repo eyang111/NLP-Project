@@ -1,0 +1,76 @@
+{
+  "dataset": "boxes_corr_train",
+  "mode": "direct",
+  "model_name_or_path": "gpt2-medium",
+  "cutoff_len": 320,
+  "diffusion_steps": 64,
+  "logits_temp": 0.98,
+  "dtype": "auto",
+  "limit": 100,
+  "checkpoint_dir": "/orcd/home/002/eyang1/boxes_diffugpt/work/outputs/diffugpt-m-correction",
+  "examples": 200,
+  "true_candidates": 100,
+  "corrupted_candidates": 100,
+  "detection_accuracy": 0.53,
+  "flags_corrupted (recall)": 0.11,
+  "accepts_true (specificity)": 0.95,
+  "precision": 0.6875,
+  "f1": 0.1896551724137931,
+  "unparsable": 0.0,
+  "repair_exact": 0.03,
+  "repair_exact_when_flagged": 0.2727272727272727,
+  "repair_box_accuracy": 0.05428571428571428,
+  "adopted_state_accuracy": 0.49,
+  "by_error_kind": {
+    "add": {
+      "n": 31,
+      "flagged": 0.03225806451612903,
+      "repaired_exactly": 0.03225806451612903
+    },
+    "move": {
+      "n": 32,
+      "flagged": 0.0625,
+      "repaired_exactly": 0.03125
+    },
+    "remove": {
+      "n": 37,
+      "flagged": 0.21621621621621623,
+      "repaired_exactly": 0.02702702702702703
+    }
+  },
+  "by_error_location": {
+    "action boxes only": {
+      "n": 13,
+      "flagged": 0.07692307692307693,
+      "repaired_exactly": 0.0
+    },
+    "untouched boxes only": {
+      "n": 76,
+      "flagged": 0.11842105263157894,
+      "repaired_exactly": 0.02631578947368421
+    },
+    "both": {
+      "n": 11,
+      "flagged": 0.09090909090909091,
+      "repaired_exactly": 0.09090909090909091
+    }
+  },
+  "by_action": {
+    "move": {
+      "n": 66,
+      "detection_accuracy": 0.5454545454545454,
+      "adopted_state_accuracy": 0.48484848484848486
+    },
+    "put": {
+      "n": 50,
+      "detection_accuracy": 0.5,
+      "adopted_state_accuracy": 0.46
+    },
+    "remove": {
+      "n": 84,
+      "detection_accuracy": 0.5357142857142857,
+      "adopted_state_accuracy": 0.5119047619047619
+    }
+  },
+  "truncated_inputs": 0
+}

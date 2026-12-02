@@ -1,0 +1,76 @@
+{
+  "dataset": "boxes_corr_dev",
+  "mode": "direct",
+  "model_name_or_path": "gpt2-medium",
+  "cutoff_len": 320,
+  "diffusion_steps": 64,
+  "logits_temp": 0.98,
+  "dtype": "auto",
+  "limit": null,
+  "checkpoint_dir": "/orcd/home/002/eyang1/boxes_diffugpt/work/baselines/diffugpt-m-clean-epoch1",
+  "examples": 4800,
+  "true_candidates": 2400,
+  "corrupted_candidates": 2400,
+  "detection_accuracy": 0.0,
+  "flags_corrupted (recall)": 0.0,
+  "accepts_true (specificity)": 0.0,
+  "precision": null,
+  "f1": 0.0,
+  "unparsable": 1.0,
+  "repair_exact": 0.0,
+  "repair_exact_when_flagged": null,
+  "repair_box_accuracy": 0.0,
+  "adopted_state_accuracy": 0.0,
+  "by_error_kind": {
+    "add": {
+      "n": 825,
+      "flagged": 0.0,
+      "repaired_exactly": 0.0
+    },
+    "move": {
+      "n": 778,
+      "flagged": 0.0,
+      "repaired_exactly": 0.0
+    },
+    "remove": {
+      "n": 797,
+      "flagged": 0.0,
+      "repaired_exactly": 0.0
+    }
+  },
+  "by_error_location": {
+    "action boxes only": {
+      "n": 344,
+      "flagged": 0.0,
+      "repaired_exactly": 0.0
+    },
+    "untouched boxes only": {
+      "n": 1777,
+      "flagged": 0.0,
+      "repaired_exactly": 0.0
+    },
+    "both": {
+      "n": 279,
+      "flagged": 0.0,
+      "repaired_exactly": 0.0
+    }
+  },
+  "by_action": {
+    "move": {
+      "n": 1390,
+      "detection_accuracy": 0.0,
+      "adopted_state_accuracy": 0.0
+    },
+    "put": {
+      "n": 1158,
+      "detection_accuracy": 0.0,
+      "adopted_state_accuracy": 0.0
+    },
+    "remove": {
+      "n": 2252,
+      "detection_accuracy": 0.0,
+      "adopted_state_accuracy": 0.0
+    }
+  },
+  "truncated_inputs": 0
+}

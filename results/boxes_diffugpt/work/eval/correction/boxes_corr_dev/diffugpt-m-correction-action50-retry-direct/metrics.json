@@ -1,0 +1,98 @@
+{
+  "dataset": "boxes_corr_dev",
+  "mode": "direct",
+  "model_name_or_path": "gpt2-medium",
+  "cutoff_len": 320,
+  "diffusion_steps": 64,
+  "logits_temp": 0.98,
+  "dtype": "auto",
+  "limit": null,
+  "checkpoint_dir": "/orcd/home/002/eyang1/boxes_diffugpt/work/outputs/diffugpt-m-correction-action50-retry",
+  "written_state_accuracy": 0.91625,
+  "written_state_unreadable": 0.0075,
+  "verdict_agrees_with_written_state": 0.5631821998320738,
+  "examples": 4800,
+  "true_candidates": 2400,
+  "corrupted_candidates": 2400,
+  "detection_accuracy": 0.58,
+  "flags_corrupted (recall)": 0.8191666666666667,
+  "accepts_true (specificity)": 0.3408333333333333,
+  "precision": 0.5541149943630215,
+  "f1": 0.6610625420309347,
+  "unparsable": 0.0,
+  "repair_exact": 0.6920833333333334,
+  "repair_exact_when_flagged": 0.8448626653102747,
+  "repair_box_accuracy": 0.7910119047619073,
+  "adopted_state_accuracy": 0.8416666666666667,
+  "by_error_kind": {
+    "add": {
+      "n": 825,
+      "flagged": 0.8072727272727273,
+      "repaired_exactly": 0.673939393939394,
+      "state_right": 0.8181818181818182,
+      "wrote_candidate": 0.15878787878787878
+    },
+    "move": {
+      "n": 778,
+      "flagged": 0.8740359897172236,
+      "repaired_exactly": 0.6838046272493573,
+      "state_right": 0.787917737789203,
+      "wrote_candidate": 0.017994858611825194
+    },
+    "remove": {
+      "n": 797,
+      "flagged": 0.7779171894604768,
+      "repaired_exactly": 0.7189460476787954,
+      "state_right": 0.9222082810539524,
+      "wrote_candidate": 0.04767879548306148
+    }
+  },
+  "by_error_location": {
+    "action boxes only": {
+      "n": 344,
+      "flagged": 0.7587209302325582,
+      "repaired_exactly": 0.4680232558139535,
+      "state_right": 0.5930232558139535,
+      "wrote_candidate": 0.31976744186046513
+    },
+    "untouched boxes only": {
+      "n": 1777,
+      "flagged": 0.8193584693303321,
+      "repaired_exactly": 0.7613956105796286,
+      "state_right": 0.9307822172200337,
+      "wrote_candidate": 0.033202025886325266
+    },
+    "both": {
+      "n": 279,
+      "flagged": 0.8924731182795699,
+      "repaired_exactly": 0.5268817204301075,
+      "state_right": 0.5913978494623656,
+      "wrote_candidate": 0.05017921146953405
+    }
+  },
+  "by_action": {
+    "move": {
+      "n": 1390,
+      "detection_accuracy": 0.5611510791366906,
+      "adopted_state_accuracy": 0.8129496402877698
+    },
+    "put": {
+      "n": 1158,
+      "detection_accuracy": 0.5587219343696027,
+      "adopted_state_accuracy": 0.8454231433506045
+    },
+    "remove": {
+      "n": 2252,
+      "detection_accuracy": 0.6025754884547069,
+      "adopted_state_accuracy": 0.8574600355239786
+    }
+  },
+  "verdict_from_written_state": {
+    "detection_accuracy": 0.9566666666666667,
+    "flags_corrupted (recall)": 0.92375,
+    "accepts_true (specificity)": 0.9895833333333334,
+    "precision": 0.9888492417484389,
+    "f1": 0.9551917277035761
+  },
+  "truncated_inputs": 0
+}

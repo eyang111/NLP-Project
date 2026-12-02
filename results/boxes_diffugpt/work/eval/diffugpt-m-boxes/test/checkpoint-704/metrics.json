@@ -1,0 +1,64 @@
+{
+  "checkpoint_dir": "/home/eyang1/boxes_diffugpt/work/baselines/diffugpt-m-clean-epoch1",
+  "dataset": "boxes_test",
+  "rows": 90090,
+  "model_name_or_path": "gpt2-medium",
+  "cutoff_len": 256,
+  "diffusion_steps": 64,
+  "logits_temp": 0.98,
+  "dtype": "bfloat16",
+  "sampler": "llamafactory.train.ddm.trainer.generate_samples (argmax, top-k confidence unmasking)",
+  "n": 90090,
+  "accuracy": 0.9756576756576757,
+  "exact_match": 0.9308691308691309,
+  "state_accuracy": 0.8441336441336441,
+  "by_numops": {
+    "0": {
+      "n": 35533,
+      "accuracy": 0.994427715081755
+    },
+    "1": {
+      "n": 26265,
+      "accuracy": 0.9651627641347801
+    },
+    "2": {
+      "n": 16290,
+      "accuracy": 0.9650092081031307
+    },
+    "3": {
+      "n": 8081,
+      "accuracy": 0.9616384110877366
+    },
+    "4": {
+      "n": 2901,
+      "accuracy": 0.9541537400896243
+    },
+    "5": {
+      "n": 786,
+      "accuracy": 0.9376590330788804
+    },
+    "6": {
+      "n": 202,
+      "accuracy": 0.9306930693069307
+    },
+    "7": {
+      "n": 29,
+      "accuracy": 0.8620689655172413
+    },
+    "8": {
+      "n": 3,
+      "accuracy": 1.0
+    }
+  },
+  "by_answer": {
+    "is empty": {
+      "n": 23132,
+      "accuracy": 0.9985734048071935
+    },
+    "contains": {
+      "n": 66958,
+      "accuracy": 0.9677409719525673
+    }
+  },
+  "truncated_prompts": 0
+}

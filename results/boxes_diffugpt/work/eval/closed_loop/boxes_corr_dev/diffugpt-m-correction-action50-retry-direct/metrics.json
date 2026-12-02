@@ -1,0 +1,120 @@
+{
+  "dataset": "boxes_corr_dev",
+  "mode": "direct",
+  "model_name_or_path": "gpt2-medium",
+  "cutoff_len": 320,
+  "diffusion_steps": 64,
+  "logits_temp": 0.98,
+  "dtype": "auto",
+  "corrupt_share": 0.5,
+  "seed": 0,
+  "limit": null,
+  "checkpoint_dir": "/orcd/home/002/eyang1/boxes_diffugpt/work/outputs/diffugpt-m-correction-action50-retry",
+  "trajectories": 200,
+  "final_state_accuracy": 0.6,
+  "all_states_right": 0.355,
+  "state_accuracy_all_steps": 0.7333333333333333,
+  "teacher_forced_state_accuracy": 0.9175,
+  "accepts_true_candidates": 0.7894302229562346,
+  "flags_corrupted_candidates": 0.9251471825063078,
+  "after_a_right_state_goes_wrong": {
+    "all": 0.08043478260869565,
+    "candidate_true": 0.009708737864077669,
+    "candidate_corrupted": 0.15224534501642936,
+    "n": 1840
+  },
+  "after_a_wrong_state_recovers": {
+    "all": 0.12142857142857143,
+    "candidate_true": 0.13380281690140844,
+    "candidate_corrupted": 0.10869565217391304,
+    "n": 560
+  },
+  "fallback_rate": 0.010416666666666666,
+  "truncated_inputs": 0,
+  "by_step": [
+    {
+      "step": 1,
+      "n": 200,
+      "state_right": 0.93,
+      "teacher_forced": 0.93,
+      "previous_state_wrong": 0.0
+    },
+    {
+      "step": 2,
+      "n": 200,
+      "state_right": 0.855,
+      "teacher_forced": 0.905,
+      "previous_state_wrong": 0.07
+    },
+    {
+      "step": 3,
+      "n": 200,
+      "state_right": 0.84,
+      "teacher_forced": 0.94,
+      "previous_state_wrong": 0.145
+    },
+    {
+      "step": 4,
+      "n": 200,
+      "state_right": 0.785,
+      "teacher_forced": 0.915,
+      "previous_state_wrong": 0.16
+    },
+    {
+      "step": 5,
+      "n": 200,
+      "state_right": 0.775,
+      "teacher_forced": 0.935,
+      "previous_state_wrong": 0.215
+    },
+    {
+      "step": 6,
+      "n": 200,
+      "state_right": 0.735,
+      "teacher_forced": 0.905,
+      "previous_state_wrong": 0.225
+    },
+    {
+      "step": 7,
+      "n": 200,
+      "state_right": 0.685,
+      "teacher_forced": 0.91,
+      "previous_state_wrong": 0.265
+    },
+    {
+      "step": 8,
+      "n": 200,
+      "state_right": 0.68,
+      "teacher_forced": 0.94,
+      "previous_state_wrong": 0.315
+    },
+    {
+      "step": 9,
+      "n": 200,
+      "state_right": 0.67,
+      "teacher_forced": 0.92,
+      "previous_state_wrong": 0.32
+    },
+    {
+      "step": 10,
+      "n": 200,
+      "state_right": 0.63,
+      "teacher_forced": 0.885,
+      "previous_state_wrong": 0.33
+    },
+    {
+      "step": 11,
+      "n": 200,
+      "state_right": 0.615,
+      "teacher_forced": 0.905,
+      "previous_state_wrong": 0.37
+    },
+    {
+      "step": 12,
+      "n": 200,
+      "state_right": 0.6,
+      "teacher_forced": 0.92,
+      "previous_state_wrong": 0.385
+    }
+  ]
+}
